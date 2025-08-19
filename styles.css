@@ -1,0 +1,55 @@
+body {
+  display: flex;
+  justify-content: center;
+}
+.frame {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  gap: 16px;
+  background-color: slategray;
+  border-radius: 16px;
+  padding: 24px;
+}
+h1 {
+  font-family: Geneva, sans-serif;
+  font-size: 64px;
+  margin:0;
+}
+.display{
+    display: flex;
+    gap:8px;
+}
+p{
+    background-color: white;
+    border: solid 4px black;
+    font-size: 48px;
+    margin:0;
+    flex:3;
+}
+.display button{
+    flex:1;
+    font-size: 32px;
+}
+button{
+    padding:0;
+    border: solid 2px black;
+    border-radius: 4px;
+}
+.buttons{
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+}
+.buttons div{
+    display: flex;
+    gap:4px;
+}
+.buttons button{
+    font-size: 24px;
+    flex:1;
+    aspect-ratio: 1/.75;
+}
+p, .buttons button, .display button{
+    font-family: Avenir,sans-serif;
+}
