@@ -19,17 +19,21 @@ h1 {
 .display{
     display: flex;
     gap:8px;
+    width:543.767px;
 }
 p{
     background-color: white;
     border: solid 4px black;
     font-size: 48px;
     margin:0;
+    overflow: auto;
+    min-width: 0;
     flex:3;
 }
 .display button{
-    flex:1;
+    flex:initial;
     font-size: 32px;
+    flex:1;
 }
 button{
     padding:0;
