@@ -49,6 +49,12 @@ btns.addEventListener("click", (e) => {
       } else {
         operator = e.target.textContent;
       }
+      break;
+    default:
+      op1 = operate();
+      display.textContent = op1;
+      op2 = null;
+      operator = null;
   }
 });
 clear.addEventListener("click", () => {
