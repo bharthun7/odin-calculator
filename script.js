@@ -29,6 +29,9 @@ function operate() {
   }
 }
 btns.addEventListener("click", (e) => {
+  if (!op1 && !operator) {
+    display.textContent = "";
+  }
   display.textContent = display.textContent + e.target.textContent;
   switch (e.target.className) {
     case "number":
@@ -51,8 +54,8 @@ btns.addEventListener("click", (e) => {
       }
       break;
     default:
-      op1 = operate();
-      display.textContent = op1;
+      display.textContent = operate();
+      op1 = null;
       op2 = null;
       operator = null;
   }
