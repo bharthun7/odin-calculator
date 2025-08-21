@@ -5,6 +5,12 @@ let btns = document.querySelector(".buttons");
 let clear = document.querySelector(".display button");
 let display = document.querySelector(".display p");
 function operate() {
+  if (!op1 || !op2) {
+    alert("Operation is invalid!");
+    display.textContent = "";
+    operator = null;
+    return null;
+  }
   switch (operator) {
     case "+":
       return +op1 + +op2;
@@ -29,9 +35,11 @@ btns.addEventListener("click", (e) => {
     case "operator":
       if (operator) {
         op1 = operate();
-        operator = e.target.textContent;
-        op2 = undefined;
-        display.textContent = op1 + operator;
+        if (op1) {
+          operator = e.target.textContent;
+          display.textContent = op1 + operator;
+        }
+        op2 = null;
       } else {
         operator = e.target.textContent;
       }
