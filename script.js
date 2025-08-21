@@ -17,8 +17,14 @@ function operate() {
     case "-":
       return +op1 - +op2;
     case "×":
-      return +op1 * +op2;
+      return Math.round(+op1 * +op2 * 100) / 100;
     case "÷":
+      if (op2 == 0) {
+        alert("Cannot divide by 0!");
+        display.textContent = "";
+        operator = null;
+        return null;
+      }
       return Math.round((+op1 / +op2) * 100) / 100;
   }
 }
