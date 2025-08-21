@@ -29,6 +29,8 @@ p{
     overflow: auto;
     min-width: 0;
     flex:3;
+    box-sizing: border-box;
+    min-height: 74px;
 }
 .display button{
     flex:initial;

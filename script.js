@@ -1,7 +1,8 @@
 let operator = null;
 let btns = document.querySelector(".buttons");
+let clear = document.querySelector(".display button");
 let display = document.querySelector(".display p");
-function operate(op1, operator, op2) {
+function operate() {
   switch (operator) {
     case "+":
       return op1 + op2;
@@ -14,7 +15,15 @@ function operate(op1, operator, op2) {
   }
 }
 btns.addEventListener("click", (e) => {
-  if (e.target.className === "number") {
-    display.textContent=display.textContent+e.target.textContent;
+  switch (e.target.className) {
+    case "number":
+      display.textContent = display.textContent + e.target.textContent;
+      break;
   }
+});
+clear.addEventListener("click", () => {
+  display.textContent = "";
+  op1 = null;
+  op2 = null;
+  operator = null;
 });
